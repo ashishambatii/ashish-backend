@@ -2,7 +2,7 @@
   "name": "chaiaurbackend",
   "version": "1.0.0",
   "description": "a backend project",
-  "type":"module",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "nodemon src/index.js"
@@ -14,6 +14,7 @@
   "author": "Ashish Ambati",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "prettier": "^3.9.5"
   }
 }
